@@ -78,7 +78,7 @@ The following should happen before attempting to run the FTIR-SIS. Depending on 
     docker run -p 3000:3000 --name front-end ftir-gui
     ```
 
-6. One running, visit localhost (user interface should be present)
+6. Once running, visit localhost (user interface should be present)
 
     ```sh
     http://localhost:3000/
@@ -120,7 +120,7 @@ The following should happen before attempting to run the FTIR-SIS. Depending on 
     npm start
     ```
 
-6. One running, visit localhost (user interface should be present)
+6. Once running, visit localhost (user interface should be present)
 
     ```sh
     http://localhost:3000/
