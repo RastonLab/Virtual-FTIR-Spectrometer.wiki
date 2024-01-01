@@ -4,12 +4,12 @@ This wiki is intended for additional documentation to reduce the size of [README
 
 ### Installation guides
 
-* Local
+* [[Local|Local-Installation]]
 
-* Online
+* [[Online|Online-Installation]]
 
 ### Developer information
 
-* Redux Toolkit
+* [[Redux Toolkit|Redux-Toolkit]]
 
-* SVGs
+* [[SVGs|SVGs]]
