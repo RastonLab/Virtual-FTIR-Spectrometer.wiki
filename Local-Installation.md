@@ -84,6 +84,38 @@ The following should happen before attempting to run the FTIR-SIS. Depending on 
     http://localhost:3000/
     ```
 
+### Additional Docker commands
+
+* List containers
+
+    ```sh
+    docker ps -a
+    ```
+
+* Stop container
+
+    ```sh
+    docker stop [NAME]
+    ```
+
+* Delete container
+
+    ```sh
+    docker rm [NAME]
+    ```
+
+* List images
+
+    ```sh
+    docker images
+    ```
+
+* Delete image
+
+    ```sh
+    docker image rm [IMAGE-ID]
+    ```
+
 ## Front-end (Node.js)
 
 1. Clone this repository
