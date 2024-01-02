@@ -28,7 +28,7 @@ The A and AAAA record IP addresses may change. To find the most recent please vi
 
 Next, traverse to your fork on GitHub. Select **Actions**. Select **I understand my workflows, go ahead and enable them**.
 
-Next, we need to make some changes to the code to change the references to ftir.rastonlab.org to your domain (ftir.example.com). These changes need to occur in the following places:
+Next, we need to make some changes to the code to change the references to `ftir.rastonlab.org` to your domain (`ftir.example.com`). These changes need to occur in the following places:
 
 `package.json`
 
@@ -44,4 +44,4 @@ export const BACKGROUND = "https:// subdomain.example.com /background";
 export const SAMPLE = "https:// subdomain.example.com /sample";
 ```
 
-After committing your changes, revisit **Actions**. Here we can see the script generating the webpage. Wait until this process is complete. This will be evident by the yellow circle changing to a green checkmark. You may need to refresh the page for this to appear. Select **Settings**. Select **Pages**. Under **Branch**, select **gh-pages** and save. Under Custom domain, enter your domain (ftir.example.com) and save. GitHub will then perform a DNS verification. This may take a few minutes to a few hours. If it does not return successful within a few minutes, revisit this page again later. Once this returns successfully, your webpage should be live. Please visit **https[]()://ftir.example.com** to verify.
+After committing your changes, revisit **Actions**. Here we can see the script generating the webpage. Wait until this process is complete. This will be evident by the yellow circle changing to a green checkmark. You may need to refresh the page for this to appear. Select **Settings**. Select **Pages**. Under **Branch**, select **gh-pages** and save. Under Custom domain, enter your domain (ftir.example.com) and save. GitHub will then perform a DNS verification. This may take a few minutes to a few hours. If it does not return successful within a few minutes, revisit this page again later. Once this returns successfully, your webpage should be live. Please visit `https://ftir.example.com` to verify.
